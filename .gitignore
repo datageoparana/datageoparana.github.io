@@ -62,3 +62,6 @@ proxy.gs.*
 # Understand-Anything — ignore intermediários e overlay; o grafo pode ser commitado
 .understand-anything/intermediate/
 .understand-anything/diff-overlay.json
+
+# Auditoria local (modern-web-guidance), não publicar
+AUDITORIA_WEB.md

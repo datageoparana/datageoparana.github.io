@@ -142,6 +142,18 @@ body {
   flex-wrap: wrap;
 }
 .meta-strip > span { display: inline-flex; align-items: center; gap: 8px; }
+/* Reserva a altura do seletor de idioma (injetado por JS) para não empurrar a página (CLS).
+   35px = chip 29px + 2px padding + 1px borda; 50px no mobile, chip de 44px (i18n-switcher.css). */
+.meta-strip-switcher { min-block-size: 35px; }
+@media (max-width: 540px) { .meta-strip-switcher { min-block-size: 50px; } }
+
+/* Fallback serif com o mesmo x-height da Fraunces (0.482, medido) para o swap
+   da fonte não mudar a altura das linhas. Testado: CLS mobile 0,305 → 0,15.
+   from-font piorou (0,77), por isso o valor fixo. */
+.wordmark, .lede, .section-title, .section-deck, .plate-title, .plate-desc,
+.colophon-body, .lgpd-text, .footer-col p, .stat-num, .plate-folio {
+  font-size-adjust: 0.482;
+}
 /* Botão Entrar do meta-strip: abre o gate; com sessão, vira indicador do email */
 .meta-login {
   border: none;
