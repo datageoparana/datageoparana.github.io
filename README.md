@@ -8,7 +8,7 @@ Landing page e hub central do ecossistema **Datageo Paraná** — plataforma de 
 
 ## Sobre
 
-O **Datageo Paraná** é um ecossistema de dashboards analíticos de dados públicos paranaenses, desenvolvido por [Avner Gomes](https://avnergomes.github.io/portfolio/). A landing page funciona como ponto de entrada do ecossistema, apresentando os 8 dashboards disponíveis, a arquitetura do projeto e as referências de dados utilizadas.
+O **Datageo Paraná** é um ecossistema de dashboards analíticos de dados públicos paranaenses, em adoção pelo [IDR-Paraná](https://www.idrparana.pr.gov.br/). A landing page funciona como ponto de entrada do ecossistema, apresentando os 8 dashboards disponíveis, a arquitetura do projeto e as referências de dados utilizadas.
 
 O site é desenvolvido com HTML5, CSS3 e JavaScript puro — sem frameworks ou etapas de build — e hospedado via GitHub Pages na organização [`datageoparana`](https://github.com/datageoparana).
 

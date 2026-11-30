@@ -40,9 +40,9 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["Placas 01–10", "Plates 01–10", "Placas 01–10"],
     ["As dez placas.", "The ten plates.", "Las diez placas."],
     ["Sobre o projeto", "About the project", "Sobre el proyecto"],
-    ["Um atlas público, independente.",
-      "A public, independent atlas.",
-      "Un atlas público, independiente."],
+    ["Um atlas público de dados do Paraná.",
+      "A public data atlas of Paraná.",
+      "Un atlas público de datos de Paraná."],
     ["Cada placa é um painel interativo independente: tabelas, mapas, gráficos, recortes municipais e exportação. Listadas em ordem de leitura recomendada, do mercado para o tecido social.",
       "Each plate is an independent interactive dashboard: tables, maps, charts, municipal cross-sections and export. Listed in recommended reading order, from the market to the social fabric.",
       "Cada placa es un panel interactivo independiente: tablas, mapas, gráficos, recortes municipales y exportación. Listadas en orden de lectura recomendado, desde el mercado hasta el tejido social."],
@@ -149,9 +149,6 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["O Datageo Paraná reúne dez painéis interativos sobre preços, produção, crédito rural, comércio exterior, emprego, saúde, segurança e demografia no estado. Tudo é construído a partir de fontes oficiais: DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR e IBGE.",
       "Datageo Paraná gathers ten interactive dashboards on prices, production, rural credit, foreign trade, employment, health, public safety and demographics in the state. Everything is built from official sources: DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR and IBGE.",
       "Datageo Paraná reúne diez paneles interactivos sobre precios, producción, crédito rural, comercio exterior, empleo, salud, seguridad y demografía en el estado. Todo se construye a partir de fuentes oficiales: DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR e IBGE."],
-    ["Cada placa permite consulta por produto, região, município e período, com visualizações em mapas, gráficos e tabelas exportáveis. O projeto é gratuito, sem vínculo institucional, e mantém o código e a documentação abertos.",
-      "Each plate allows queries by product, region, municipality and period, with visualizations in maps, charts and exportable tables. The project is free, with no institutional affiliation, and keeps its code and documentation open.",
-      "Cada placa permite consulta por producto, región, municipio y período, con visualizaciones en mapas, gráficos y tablas exportables. El proyecto es gratuito, sin vínculo institucional, y mantiene el código y la documentación abiertos."],
     ["Documentação", "Documentation", "Documentación"],
     ["Arquitetura", "Architecture", "Arquitectura"],
     ["Referências", "References", "Referencias"],
@@ -168,11 +165,14 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["Dez placas com indicadores-chave (KPIs) de preços, produção, crédito rural, comércio exterior, emprego, saúde, segurança e demografia do Paraná. Composto em Fraunces, IBM Plex Sans e JetBrains Mono.",
       "Ten plates with key indicators (KPIs) on prices, production, rural credit, foreign trade, employment, health, public safety and demographics of Paraná. Composed in Fraunces, IBM Plex Sans and JetBrains Mono.",
       "Diez placas con indicadores clave (KPIs) de precios, producción, crédito rural, comercio exterior, empleo, salud, seguridad y demografía de Paraná. Compuesto en Fraunces, IBM Plex Sans y JetBrains Mono."],
-    ["Editor", "Editor", "Editor"],
+    ["Instituição", "Institution", "Institución"],
+    ["Em adoção pelo IDR-Paraná, Governo do Paraná.",
+      "Being adopted by IDR-Paraná, Government of Paraná.",
+      "En proceso de adopción por el IDR-Paraná, Gobierno de Paraná."],
     ["Catálogo", "Catalog", "Catálogo"],
-    ["Dados públicos · Sem vínculo institucional",
-      "Public data · No institutional affiliation",
-      "Datos públicos · Sin vínculo institucional"],
+    ["Dados públicos · IDR-Paraná · Governo do Paraná",
+      "Public data · IDR-Paraná · Government of Paraná",
+      "Datos públicos · IDR-Paraná · Gobierno de Paraná"],
     ["Curitiba · Paraná · Brasil", "Curitiba · Paraná · Brazil", "Curitiba · Paraná · Brasil"],
 
     // ── bug modal / report ────────────────────────────────────────────
@@ -488,9 +488,6 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["Exportar dados filtrados em CSV",
       "Export filtered data as CSV",
       "Exportar datos filtrados en CSV"],
-    ["Desenvolvido por Avner Gomes",
-      "Developed by Avner Gomes",
-      "Desarrollado por Avner Gomes"],
 
     // ── precos-diarios / API panel ────────────────────────────────────
     ["API de Precos Agricolas", "Agricultural Price API", "API de Precios Agrícolas"],
@@ -673,7 +670,6 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["Rolar para a direita", "Scroll right", "Desplazar a la derecha"],
     ["Rolar abas para a esquerda", "Scroll tabs left", "Desplazar pestañas a la izquierda"],
     ["Rolar abas para a direita", "Scroll tabs right", "Desplazar pestañas a la derecha"],
-    ["Portfolio", "Portfolio", "Portafolio"],
     ["Registros", "Records", "Registros"],
     ["Registros:", "Records:", "Registros:"],
     ["Periodo", "Period", "Período"],
@@ -1291,18 +1287,18 @@ window.__I18N_TEXT_MAP__ = (function () {
     ["Seu cadastro é do modelo antigo de aprovação. Reenvie o formulário abaixo para liberar o acesso gratuito na hora.",
       "Your registration is from the old approval model. Resubmit the form below to unlock free access instantly.",
       "Su registro es del modelo antiguo de aprobación. Reenvíe el formulario a continuación para liberar el acceso gratuito al instante."],
-    ["Acesso negado para este email. Se acha que houve engano, escreva para avnerpaesgomes@gmail.com.",
-      "Access denied for this email. If you believe this is a mistake, write to avnerpaesgomes@gmail.com.",
-      "Acceso denegado para este correo. Si cree que hubo un error, escriba a avnerpaesgomes@gmail.com."],
+    ["Acesso negado para este email. Se acha que houve engano, use o botão de reportar problema no canto da página.",
+      "Access denied for this email. If you believe this is a mistake, use the report-a-problem button in the corner of the page.",
+      "Acceso denegado para este correo. Si cree que hubo un error, use el botón de reportar problema en la esquina de la página."],
     ["Não foi possível verificar agora. Tente novamente em instantes.",
       "We could not verify right now. Please try again shortly.",
       "No se pudo verificar ahora. Inténtelo de nuevo en unos instantes."],
     ["O servidor demorou a responder e seu cadastro pode ter sido enviado. Aguarde um minuto e tente a aba Entrar com seu email.",
       "The server took too long to respond and your registration may have gone through. Wait a minute and try the Sign in tab with your email.",
       "El servidor tardó en responder y su registro puede haberse enviado. Espere un minuto e intente la pestaña Entrar con su correo."],
-    ["O servidor não confirmou o cadastro. Tente novamente; se continuar falhando, escreva para avnerpaesgomes@gmail.com.",
-      "The server did not confirm the registration. Try again; if it keeps failing, write to avnerpaesgomes@gmail.com.",
-      "El servidor no confirmó el registro. Inténtelo de nuevo; si sigue fallando, escriba a avnerpaesgomes@gmail.com."],
+    ["O servidor não confirmou o cadastro. Tente novamente; se continuar falhando, use o botão de reportar problema no canto da página.",
+      "The server did not confirm the registration. Try again; if it keeps failing, use the report-a-problem button in the corner of the page.",
+      "El servidor no confirmó el registro. Inténtelo de nuevo; si sigue fallando, use el botón de reportar problema en la esquina de la página."],
 
     // ── gate de cadastro/login (auth.js): tela de sucesso ────────────
     // A frase de confirmação intercala <strong>email</strong>, então os dois
@@ -1313,12 +1309,7 @@ window.__I18N_TEXT_MAP__ = (function () {
     [". O Datageo Paraná é gratuito para sempre, sem paywall e sem período de teste. Código e dados abertos.",
       ". Datageo Paraná is free forever, with no paywall and no trial period. Open code and data.",
       ". Datageo Paraná es gratuito para siempre, sin paywall y sin período de prueba. Código y datos abiertos."],
-    ["Apoie com uma doação (opcional)", "Support with a donation (optional)", "Apoye con una donación (opcional)"],
-    ["Baixar QR Code PIX", "Download the PIX QR Code", "Descargar el código QR PIX"],
     ["Clique para baixar", "Click to download", "Haga clic para descargar"],
-    ["Doações via PIX ajudam a custear domínios, armazenamento e novas placas. Nada é condição de acesso.",
-      "PIX donations help cover domains, storage and new plates. Nothing is a condition of access.",
-      "Las donaciones vía PIX ayudan a costear dominios, almacenamiento y nuevas placas. Nada es condición de acceso."],
     ["Acessar painéis agora", "Access the dashboards now", "Acceder a los paneles ahora"],
 
     // ── landing: vocabulário painéis + aviso de cadastro pré-clique ──
@@ -1336,12 +1327,6 @@ window.__I18N_TEXT_MAP__ = (function () {
 
     // ── landing: navegação do footer ─────────────────────────────────
     ["Navegação", "Navigation", "Navegación"],
-    ["Doar via PIX", "Donate via PIX", "Donar vía PIX"],
-    ["Contato", "Contact", "Contacto"],
-
-    // ── gate (auth.js): linha discreta de doação na tela de sucesso ──
-    ["Quer apoiar o projeto?", "Want to support the project?", "¿Quieres apoyar el proyecto?"],
-    ["Doe via PIX (opcional)", "Donate via PIX (optional)", "Dona vía PIX (opcional)"],
   ];
 
   var en = {}, es = {};

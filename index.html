@@ -6,7 +6,7 @@
     <meta name="robots" content="index,follow" />
     <meta name="description" content="Datageo Paraná — 10 painéis interativos com indicadores-chave (KPIs) de preços, produção, crédito rural, comércio exterior, emprego, saúde, segurança e demografia do agronegócio paranaense. Dados oficiais DERAL/SEAB, SIMA, BCB/SICOR, ComexStat/MDIC, RAIS/MTE, DATASUS/MS, SESP-PR e IBGE com filtros, mapas e exportação." />
     <meta name="keywords" content="preços agropecuários Paraná, dashboard agronegócio, BI agropecuário, gestão dados cooperativa, painel preços SEAB DERAL, série histórica preços agrícolas, CRM agro, ERP rural, automação dados agropecuários, sistema gestão rural Paraná, cotações agrícolas, preços florestais, preços terras rurais, valor bruto produção, inteligência de mercado agro, agricultural prices Brazil, agribusiness dashboard, farm BI tool, cooperative data management, crop price time series, rural CRM, agricultural ERP, farm data automation, agribusiness market intelligence, SEAB DERAL open data, precios agropecuarios Paraná, tablero agronegocios, BI agropecuario, gestión datos cooperativa, panel precios agrícolas, CRM agro, ERP rural, automatización datos agropecuarios, inteligencia de mercado agro, cotizaciones agrícolas, KPI agronegócio, indicadores agro Paraná, agricultural KPI Brazil, indicadores-chave agropecuários">
-    <meta name="author" content="Avner Gomes">
+    <meta name="author" content="IDR-Paraná">
     <meta name="geo.region" content="BR-PR">
     <meta name="geo.placename" content="Paraná, Brasil">
     <link rel="canonical" href="https://datageoparana.github.io/" />
@@ -26,20 +26,20 @@
     <meta name="twitter:description" content="10 painéis com indicadores-chave (KPIs) de preços, produção, crédito rural, comércio exterior, emprego, saúde, segurança e demografia do agronegócio paranaense." />
     <meta name="twitter:image" content="https://datageoparana.github.io/og-image.png" />
     <title>Datageo Paraná — 10 Painéis de Dados do Paraná</title>
-    <!-- JSON-LD: Person reference (canonical identity at portfolio) -->
+    <!-- JSON-LD: organização responsável -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://avnergomes.github.io/portfolio/#person",
-      "name": "Avner Paes Gomes",
-      "alternateName": ["Avner Gomes"],
-      "url": "https://avnergomes.github.io/portfolio/",
-      "sameAs": [
-        "https://www.linkedin.com/in/avnergomes/",
-        "https://github.com/avnergomes",
-        "https://www.upwork.com/freelancers/avnergomes"
-      ]
+      "@type": "GovernmentOrganization",
+      "@id": "https://www.idrparana.pr.gov.br/#org",
+      "name": "Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER",
+      "alternateName": ["IDR-Paraná"],
+      "url": "https://www.idrparana.pr.gov.br/",
+      "parentOrganization": {
+        "@type": "GovernmentOrganization",
+        "name": "Governo do Estado do Paraná",
+        "url": "https://www.parana.pr.gov.br/"
+      }
     }
     </script>
 
@@ -50,17 +50,15 @@
       "@type": "WebApplication",
       "@id": "https://datageoparana.github.io/#webapp",
       "name": "Datageo Paraná",
-      "description": "Ecosystem of 10 interactive dashboards on Paraná (Brazil) agribusiness and public-sector data, with time series, rankings, maps and KPI exports built from official sources (SEAB/DERAL, BCB/SICOR, ComexStat/MDIC, IBGE Censo, RAIS/MTE, DATASUS, SESP-PR). Free public access. Personal public project maintained by Avner Paes Gomes, with no institutional affiliation.",
+      "description": "Ecosystem of 10 interactive dashboards on Paraná (Brazil) agribusiness and public-sector data, with time series, rankings, maps and KPI exports built from official sources (SEAB/DERAL, BCB/SICOR, ComexStat/MDIC, IBGE Censo, RAIS/MTE, DATASUS, SESP-PR). Free public access. Platform being adopted by IDR-Paraná (Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER), Government of Paraná.",
       "url": "https://datageoparana.github.io/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "inLanguage": "pt-BR",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
       "areaServed": { "@type": "AdministrativeArea", "name": "Paraná", "addressCountry": "BR" },
-      "author": { "@id": "https://avnergomes.github.io/portfolio/#person" },
-      "creator": { "@id": "https://avnergomes.github.io/portfolio/#person" },
-      "publisher": { "@id": "https://avnergomes.github.io/portfolio/#person" },
-      "keywords": "DataGeo Paraná, VBP Paraná, ComexStat Paraná, agricultural prices Brazil, agribusiness dashboard, farm BI, SEAB DERAL, open data Paraná, Avner Paes Gomes"
+      "publisher": { "@id": "https://www.idrparana.pr.gov.br/#org" },
+      "keywords": "DataGeo Paraná, VBP Paraná, ComexStat Paraná, agricultural prices Brazil, agribusiness dashboard, farm BI, SEAB DERAL, open data Paraná, IDR-Paraná"
     }
     </script>
 
@@ -74,7 +72,7 @@
       "description": "Collection of 10 public dashboards on Paraná agribusiness and public-sector data.",
       "url": "https://datageoparana.github.io/",
       "isPartOf": { "@id": "https://datageoparana.github.io/#webapp" },
-      "creator": { "@id": "https://avnergomes.github.io/portfolio/#person" },
+      "publisher": { "@id": "https://www.idrparana.pr.gov.br/#org" },
       "hasPart": [
         {"@type": "WebApplication", "name": "VBP Paraná — Valor Bruto da Produção Agropecuária", "url": "https://avnergomes.github.io/vbp-parana/", "about": "Gross Production Value by municipality and productive chain, SEAB/DERAL 2012-2024"},
         {"@type": "WebApplication", "name": "Preços Diários — Cotações desde 2003", "url": "https://avnergomes.github.io/precos-diarios/", "about": "Daily commodity price quotes, SEAB/DERAL"},
@@ -100,6 +98,7 @@
     </noscript>
     <link rel="preload" href="styles.css" as="style" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/gov/gov-bar.css" />
     <!-- Google Analytics 4 (descomente e substitua GA_MEASUREMENT_ID para ativar)
     <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
     <script>
@@ -118,6 +117,12 @@
   </head>
   <body>
     <a href="#main-content" class="sr-only focus-visible-only" data-i18n="nav.skipToContent">Pular para o conteúdo</a>
+    <div class="pr-gov-bar" role="complementary" aria-label="Barra institucional do Governo do Paraná">
+      <div class="pr-gov-bar__inner">
+        <a class="pr-gov-bar__marca" href="https://www.parana.pr.gov.br/" target="_blank" rel="noopener"><img src="assets/gov/pr-gov-br.png" alt="Governo do Paraná" width="78" height="21" /></a>
+        <a class="pr-gov-bar__org" href="https://www.idrparana.pr.gov.br/" target="_blank" rel="noopener">IDR-Paraná</a>
+      </div>
+    </div>
     <noscript>
       <div style="padding:2rem;max-width:800px;margin:0 auto;font-family:system-ui,sans-serif;text-align:center">
         <h1>Datageo Parana</h1>
@@ -403,7 +408,7 @@
             <span class="rule" aria-hidden="true"></span>
             <span data-i18n="colofao.kicker">Sobre o projeto</span>
           </div>
-          <h2 class="section-title"><span data-i18n="colofao.sectionTitle">Um atlas público, independente.</span></h2>
+          <h2 class="section-title"><span data-i18n="colofao.sectionTitle">Um atlas público de dados do Paraná.</span></h2>
 
           <div class="colophon">
             <div class="colophon-body">
@@ -414,20 +419,25 @@
                 Cada placa permite consulta por produto, região, município e período, com visualizações em mapas, gráficos e tabelas exportáveis. <strong>O acesso é grátis vitalício, sem paywall e sem período de teste</strong>: pedimos apenas um cadastro único com email no primeiro acesso, liberado na hora, sem cobrança presente nem futura. <strong>Código aberto</strong> no GitHub e <strong>dados abertos</strong> coletados de fontes públicas oficiais.
               </p>
               <p data-i18n-html="colofao.paragraph3">
-                Se o atlas for útil para o seu trabalho e você puder contribuir, doações via PIX ajudam a custear domínios, armazenamento, atualização das séries e novas placas. Qualquer valor faz diferença, e nada é condição de uso.
+                O <em>Datageo Paraná</em> está em adoção pelo <strong>IDR-Paraná</strong>, o Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER, autarquia vinculada à Secretaria da Agricultura e do Abastecimento (SEAB) do Governo do Paraná.
               </p>
             </div>
             <aside class="colophon-aside">
-              <div class="aside-block aside-donate">
-                <span class="aside-label" data-i18n="colofao.donateLabel">Apoie com uma doação</span>
-                <a class="btn primary" href="doar.html" data-i18n="colofao.donateCta">Contribua com o projeto aqui!</a>
-                <p class="aside-pix-note" data-i18n="colofao.donateNote">Doação opcional. O acesso continua livre mesmo sem contribuir.</p>
+              <div class="aside-block aside-org">
+                <span class="aside-label" data-i18n="colofao.orgLabel">Instituição</span>
+                <a class="org-mark" href="https://www.idrparana.pr.gov.br/" target="_blank" rel="noopener">
+                  <picture>
+                    <source srcset="assets/gov/idr-parana.webp" type="image/webp" />
+                    <img src="assets/gov/idr-parana.png" alt="IDR-Paraná" width="220" height="64" loading="lazy" decoding="async" />
+                  </picture>
+                </a>
+                <p class="aside-pix-note" data-i18n="colofao.orgNote">Instituto de Desenvolvimento Rural do Paraná - IAPAR-EMATER</p>
               </div>
               <div class="aside-block">
                 <span class="aside-label">Documentação</span>
                 <a href="arquitetura.html" class="aside-link">Arquitetura</a>
                 <a href="referencias.html" class="aside-link">Referências</a>
-                <a href="https://github.com/avnergomes" class="aside-link" target="_blank" rel="noopener" data-i18n="colofao.sourceCode">Código-fonte (GitHub)</a>
+                <a href="https://github.com/datageoparana/datageoparana.github.io" class="aside-link" target="_blank" rel="noopener" data-i18n="colofao.sourceCode">Código-fonte (GitHub)</a>
               </div>
               <div class="aside-block">
                 <span class="aside-label">Fontes oficiais</span>
@@ -463,28 +473,26 @@
             <p>Dez placas com indicadores-chave (KPIs) de preços, produção, crédito rural, comércio exterior, emprego, saúde, segurança e demografia do Paraná. Composto em Fraunces, IBM Plex Sans e JetBrains Mono.</p>
           </div>
           <div class="footer-col">
-            <h4>Editor</h4>
-            <a class="developer-link" href="https://avnergomes.github.io/portfolio/" target="_blank" rel="noopener" title="Desenvolvido por Avner Gomes">
+            <h4>Instituição</h4>
+            <a class="org-mark" href="https://www.idrparana.pr.gov.br/" target="_blank" rel="noopener">
               <picture>
-                <source srcset="assets/avatar-80.webp" type="image/webp" />
-                <img src="assets/avatar-80.png" alt="" width="40" height="40" loading="lazy" decoding="async" />
+                <source srcset="assets/gov/idr-parana.webp" type="image/webp" />
+                <img src="assets/gov/idr-parana.png" alt="IDR-Paraná" width="176" height="51" loading="lazy" decoding="async" />
               </picture>
-              <span>Avner Gomes</span>
             </a>
+            <p>Em adoção pelo IDR-Paraná, Governo do Paraná.</p>
           </div>
           <div class="footer-col">
             <h4>Navegação</h4>
             <nav class="footer-nav">
-              <a href="doar.html">Doar via PIX</a>
               <a href="arquitetura.html">Arquitetura</a>
               <a href="referencias.html">Referências</a>
-              <a href="mailto:avnerpaesgomes@gmail.com">Contato</a>
             </nav>
             <p class="footer-catalog">ATL · DGPR · ED. 2026 · v.10</p>
           </div>
         </div>
         <div class="footer-bottom">
-          <span>Dados públicos · Sem vínculo institucional</span>
+          <span>Dados públicos · IDR-Paraná · Governo do Paraná</span>
           <span>Curitiba · Paraná · Brasil</span>
         </div>
       </footer>

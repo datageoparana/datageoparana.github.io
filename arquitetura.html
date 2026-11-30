@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index,follow" />
     <meta name="description" content="Arquitetura do ecossistema Datageo Parana - Diagramas de fluxo, camadas de aplicacao, fontes de dados e infraestrutura." />
-    <meta name="author" content="Avner Gomes">
+    <meta name="author" content="IDR-Paraná">
     <link rel="canonical" href="https://datageoparana.github.io/arquitetura.html" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Arquitetura - Datageo Parana">
@@ -22,6 +22,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..600,30..100&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
     <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,30..100;1,9..144,300..600,30..100&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/gov/gov-bar.css" />
     <link rel="stylesheet" href="i18n/i18n-switcher.css" />
     <!-- Dicionarios (i18n-dict.js + i18n-text-map.js) carregados sob demanda por i18n.js quando lang != pt. -->
     <script defer src="i18n/i18n.js"></script>
@@ -209,6 +210,12 @@
     </style>
   </head>
   <body>
+    <div class="pr-gov-bar" role="complementary" aria-label="Barra institucional do Governo do Paraná">
+      <div class="pr-gov-bar__inner">
+        <a class="pr-gov-bar__marca" href="https://www.parana.pr.gov.br/" target="_blank" rel="noopener"><img src="assets/gov/pr-gov-br.png" alt="Governo do Paraná" width="78" height="21" /></a>
+        <a class="pr-gov-bar__org" href="https://www.idrparana.pr.gov.br/" target="_blank" rel="noopener">IDR-Paraná</a>
+      </div>
+    </div>
     <header class="site-header">
       <div class="content-wrapper">
         <a href="index.html" class="back-link">&larr; Voltar para Datageo Parana</a>
@@ -555,7 +562,6 @@ subgraph "Dashboards"
     D6[Emprego Agro]
     D7[Censo Parana]
     D8[Credito Rural]
-    D9[Portfolio]
     D10[Saude Parana]
     D11[Seguranca Parana]
 end
@@ -574,7 +580,6 @@ subgraph "Google Sheets"
     S6[Sheet Emprego]
     S7[Sheet Censo]
     S8[Sheet Credito Rural]
-    S9[Sheet Portfolio]
     S10[Sheet Saude]
     S11[Sheet Seguranca]
 end
@@ -583,10 +588,10 @@ subgraph "Control Panel"
     CP[controlpanel<br/>Visualizacao Unificada]
 end
 
-D1 & D2 & D3 & D4 & D5 & D6 & D7 & D8 & D9 & D10 & D11 --> PROXY
+D1 & D2 & D3 & D4 & D5 & D6 & D7 & D8 & D10 & D11 --> PROXY
 PROXY --> TRACKING
-TRACKING --> S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & S9 & S10 & S11
-S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & S9 & S10 & S11 --> CP
+TRACKING --> S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & S10 & S11
+S1 & S2 & S3 & S4 & S5 & S6 & S7 & S8 & S10 & S11 --> CP
                 </pre>
               </div>
             </div>

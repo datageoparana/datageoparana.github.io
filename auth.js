@@ -334,7 +334,7 @@
           // recadastro, que hoje libera o acesso na hora.
           switchToSignup(overlay, email, 'Seu cadastro é do modelo antigo de aprovação. Reenvie o formulário abaixo para liberar o acesso gratuito na hora.');
         } else if (status === 'denied') {
-          setMessage(msg, 'Acesso negado para este email. Se acha que houve engano, escreva para avnerpaesgomes@gmail.com.', 'error');
+          setMessage(msg, 'Acesso negado para este email. Se acha que houve engano, use o botão de reportar problema no canto da página.', 'error');
         } else {
           // Email não encontrado: troca para a aba de cadastro com o email
           // já preenchido. O recadastro é gratuito e imediato, inclusive para
@@ -386,7 +386,7 @@
         if (err && err.message === 'timeout') {
           setMessage(msg, 'O servidor demorou a responder e seu cadastro pode ter sido enviado. Aguarde um minuto e tente a aba Entrar com seu email.', 'error');
         } else {
-          setMessage(msg, 'O servidor não confirmou o cadastro. Tente novamente; se continuar falhando, escreva para avnerpaesgomes@gmail.com.', 'error');
+          setMessage(msg, 'O servidor não confirmou o cadastro. Tente novamente; se continuar falhando, use o botão de reportar problema no canto da página.', 'error');
         }
         btn.disabled = false;
         btn.textContent = 'Criar acesso gratuito';
@@ -422,10 +422,7 @@
       '<p class="gate-success-desc">Cadastro confirmado para <strong>' + escapeHtml(email) + '</strong>. O Datageo Paraná é gratuito para sempre, sem paywall e sem período de teste. Código e dados abertos.</p>',
       '<div class="gate-success-actions">',
       '  <button type="button" class="btn primary gate-btn" id="dg-success-enter">Acessar painéis agora</button>',
-      '</div>',
-      // Doação reduzida a uma linha discreta: o pitch completo (QR, copia e
-      // cola) vive em doar.html, sem empurrar o CTA principal para baixo.
-      '<p class="gate-donate-line">Quer apoiar o projeto? <a href="doar.html" target="_blank" rel="noopener">Doe via PIX (opcional)</a>.</p>'
+      '</div>'
     ].join('');
     card.appendChild(success);
 
@@ -578,8 +575,6 @@
   function attachCardInterceptors() {
     var links = document.querySelectorAll('a[href*="avnergomes.github.io/"]');
     Array.prototype.forEach.call(links, function (link) {
-      // Skip the developer-link footer (portfolio) — it's not a gated dashboard
-      if (link.classList.contains('developer-link')) return;
       link.addEventListener('click', function (e) {
         if (readSession()) return;
         e.preventDefault();
