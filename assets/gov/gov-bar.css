@@ -1,8 +1,8 @@
 /* Barra institucional do Governo do Paraná (padrão inst-bar Celepar: fundo #3f4e55, marca PR.GOV.BR). */
 .pr-gov-bar{background:#3f4e55;color:#fff;font:600 12px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.06em}
-.pr-gov-bar__inner{max-width:1280px;margin:0 auto;padding:0 16px;min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.pr-gov-bar__inner{max-width:1280px;margin:0 auto;padding:0 16px;min-height:40px;display:flex;align-items:center;justify-content:flex-start;gap:16px}
 .pr-gov-bar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
-.pr-gov-bar__org{text-transform:uppercase;opacity:.9}
+.pr-gov-bar__org{position:relative;padding-left:17px;text-transform:uppercase;opacity:.9}.pr-gov-bar__org::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:1px;background:rgba(255,255,255,.4)}
 .pr-gov-bar a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
 .pr-gov-bar a:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
 .pr-gov-bar img{display:block;width:78px;height:21px}
