@@ -1,7 +1,7 @@
 /**
  * Datageo Paraná — Dashboard Referer Gate
  *
- * Para uso nos dashboards externos (avnergomes.github.io/<dashboard>).
+ * Para uso nos dashboards (datageoparana.github.io/<dashboard>).
  * Garante que a página só abra se:
  *   1. O usuário chegou via link do datageoparana.github.io (referer), OU
  *   2. Já tem sessao ativa no proprio dominio do dashboard (sessionStorage), OU

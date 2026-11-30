@@ -9,16 +9,16 @@
 - Status: platform being adopted by IDR-Paraná
 
 ## The 10 dashboards
-- [VBP Paraná](https://avnergomes.github.io/vbp-parana/) — Gross Production Value of Paraná agriculture by municipality, productive chain and year (SEAB/DERAL, 2012-2024).
-- [Preços Diários](https://avnergomes.github.io/precos-diarios/) — Daily commodity price quotes for Paraná markets since 2003 (SEAB/DERAL).
-- [Preços Florestais](https://avnergomes.github.io/precos-florestais/) — Forestry product price series since 1997 (SEAB/DERAL).
-- [Preços de Terras](https://avnergomes.github.io/precos-de-terras/) — Rural land price series since 1998 (SEAB/DERAL).
-- [ComexStat Paraná](https://avnergomes.github.io/comexstat-parana/) — Agricultural foreign trade (exports and imports) for Paraná (ComexStat/MDIC).
-- [Emprego Agro Paraná](https://avnergomes.github.io/emprego-agro-parana/) — Formal employment in agribusiness since 2002 (RAIS/MTE).
-- [Censo Paraná](https://avnergomes.github.io/censo-parana/) — Municipal demographic evolution from IBGE Censo.
-- [Crédito Rural Paraná](https://avnergomes.github.io/credito-rural-parana/) — Rural credit and financing data since 2013 (BCB/SICOR).
-- [Saúde Paraná](https://avnergomes.github.io/saude-parana/) — Public health indicators (DATASUS/MS).
-- [Segurança Paraná](https://avnergomes.github.io/seguranca-parana/) — Public safety indicators (SESP-PR).
+- [VBP Paraná](https://datageoparana.github.io/vbp-parana/) — Gross Production Value of Paraná agriculture by municipality, productive chain and year (SEAB/DERAL, 2012-2024).
+- [Preços Diários](https://datageoparana.github.io/precos-diarios/) — Daily commodity price quotes for Paraná markets since 2003 (SEAB/DERAL).
+- [Preços Florestais](https://datageoparana.github.io/precos-florestais/) — Forestry product price series since 1997 (SEAB/DERAL).
+- [Preços de Terras](https://datageoparana.github.io/precos-de-terras/) — Rural land price series since 1998 (SEAB/DERAL).
+- [ComexStat Paraná](https://datageoparana.github.io/comexstat-parana/) — Agricultural foreign trade (exports and imports) for Paraná (ComexStat/MDIC).
+- [Emprego Agro Paraná](https://datageoparana.github.io/emprego-agro-parana/) — Formal employment in agribusiness since 2002 (RAIS/MTE).
+- [Censo Paraná](https://datageoparana.github.io/censo-parana/) — Municipal demographic evolution from IBGE Censo.
+- [Crédito Rural Paraná](https://datageoparana.github.io/credito-rural-parana/) — Rural credit and financing data since 2013 (BCB/SICOR).
+- [Saúde Paraná](https://datageoparana.github.io/saude-parana/) — Public health indicators (DATASUS/MS).
+- [Segurança Paraná](https://datageoparana.github.io/seguranca-parana/) — Public safety indicators (SESP-PR).
 
 ## About this project
 - Covers the 399 municipalities of Paraná state with series from 1991 to 2025. Open source and open data.

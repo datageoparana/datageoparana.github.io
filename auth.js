@@ -572,9 +572,26 @@
     }
   }
 
+  // Painéis servidos em datageoparana.github.io/<painel>/ (mesma origem do hub
+  // desde a migração); avnergomes.github.io fica só para links antigos.
+  var PANEL_HOSTS = ['datageoparana.github.io', 'avnergomes.github.io'];
+  var PANEL_PATHS = ['vbp-parana', 'precos-diarios', 'precos-florestais', 'precos-de-terras',
+    'comexstat-parana', 'emprego-agro-parana', 'censo-parana', 'credito-rural-parana',
+    'saude-parana', 'seguranca-parana'];
+
+  function isPanelLink(link) {
+    try {
+      var url = new URL(link.href);
+      var first = url.pathname.split('/')[1] || '';
+      return PANEL_HOSTS.indexOf(url.hostname) !== -1 && PANEL_PATHS.indexOf(first) !== -1;
+    } catch (e) {
+      return false;
+    }
+  }
+
   function attachCardInterceptors() {
-    var links = document.querySelectorAll('a[href*="avnergomes.github.io/"]');
-    Array.prototype.forEach.call(links, function (link) {
+    var links = Array.prototype.filter.call(document.querySelectorAll('a[href]'), isPanelLink);
+    links.forEach(function (link) {
       link.addEventListener('click', function (e) {
         if (readSession()) return;
         e.preventDefault();

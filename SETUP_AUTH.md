@@ -114,7 +114,7 @@ Ou apague manualmente `localStorage.dg_auth_session` no DevTools.
 
 ## 4. Gate de referer nos dashboards externos
 
-Os dashboards (`vbp-parana`, `precos-diarios`, etc.) ficam em `https://avnergomes.github.io/<dashboard>/`. Como `localStorage` é por origem, eles **não compartilham sessão** com `datageoparana.github.io`. Em vez de duplicar todo o login gate em cada dashboard, usamos um **gate por referer**: o dashboard só abre se:
+Desde 2026-11-30 os dashboards (`vbp-parana`, `precos-diarios`, etc.) ficam em `https://datageoparana.github.io/<dashboard>/`, a mesma origem do hub, e portanto **compartilham `localStorage`** com ele. O gate de referer abaixo é histórico (os painéis hoje só exibem um convite não bloqueante ao hub).
 
 1. O visitante chegou via link do `datageoparana.github.io` (referer válido), OU
 2. Já tem sessão ativa neste mesmo dashboard (sessionStorage), OU
@@ -157,16 +157,16 @@ Os links/cartões para os dashboards **precisam** usar `rel="noopener"` (sem `no
 
 | Repositório | Arquivo modificado | URL pública |
 |---|---|---|
-| `vbp-parana` | `dashboard/index.html` | https://avnergomes.github.io/vbp-parana/ |
-| `precos-diarios` | `dashboard/index.html` | https://avnergomes.github.io/precos-diarios/ |
-| `precos-florestais` | `dashboard/index.html` | https://avnergomes.github.io/precos-florestais/ |
-| `precos-de-terras` | `dashboard/index.html` | https://avnergomes.github.io/precos-de-terras/ |
-| `comexstat-parana` | `dashboard/index.html` | https://avnergomes.github.io/comexstat-parana/ |
-| `emprego-agro-parana` | `dashboard/index.html` | https://avnergomes.github.io/emprego-agro-parana/ |
-| `censo-parana` | `dashboard/index.html` | https://avnergomes.github.io/censo-parana/ |
-| `credito-rural-parana` | `dashboard/index.html` | https://avnergomes.github.io/credito-rural-parana/ |
-| `saude-parana` | `dashboard/index.html` | https://avnergomes.github.io/saude-parana/ |
-| `seguranca-parana` | `dashboard/index.html` | https://avnergomes.github.io/seguranca-parana/ |
+| `vbp-parana` | `dashboard/index.html` | https://datageoparana.github.io/vbp-parana/ |
+| `precos-diarios` | `dashboard/index.html` | https://datageoparana.github.io/precos-diarios/ |
+| `precos-florestais` | `dashboard/index.html` | https://datageoparana.github.io/precos-florestais/ |
+| `precos-de-terras` | `dashboard/index.html` | https://datageoparana.github.io/precos-de-terras/ |
+| `comexstat-parana` | `dashboard/index.html` | https://datageoparana.github.io/comexstat-parana/ |
+| `emprego-agro-parana` | `dashboard/index.html` | https://datageoparana.github.io/emprego-agro-parana/ |
+| `censo-parana` | `dashboard/index.html` | https://datageoparana.github.io/censo-parana/ |
+| `credito-rural-parana` | `dashboard/index.html` | https://datageoparana.github.io/credito-rural-parana/ |
+| `saude-parana` | `dashboard/index.html` | https://datageoparana.github.io/saude-parana/ |
+| `seguranca-parana` | `dashboard/index.html` | https://datageoparana.github.io/seguranca-parana/ |
 
 ### Versão hospedada (alternativa)
 
