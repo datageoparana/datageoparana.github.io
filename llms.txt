@@ -4,4 +4,4 @@
 
 - [Página](https://planejamento.177-220-151-134.sslip.io/datageo/)
 - [llms.txt atual](https://planejamento.177-220-151-134.sslip.io/datageo/llms.txt)
-- [Portal de dados rurais do Paraná](https://planejamento.177-220-151-134.sslip.io/)
+- [Observatório do Rural Paranaense](https://planejamento.177-220-151-134.sslip.io/): um portal de dados rurais do Paraná
